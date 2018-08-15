@@ -1,2 +1,2 @@
 Welcome to the CMOG-Calendar wiki!
-The Joomla Component "CMOG Calendar!" was created for a parish website to include events basted on the Julian Calendar moveable Feasts dates. 
+The Joomla Component "CMOG Calendar!" was created for a parish website to include events basted on the Julian Calendar moveable Feasts dates. This project is to do the same with a Wordpress plugin.
