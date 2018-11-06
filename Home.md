@@ -10,6 +10,16 @@ Still a work in progress, it is now being tested for a rewrite of [https://churc
 
 This is an attempt to take the concept and data from a Joomla Mod I wrote, and make a Wordpress plugin for a Calendar based on the Orthodox Church Year.   It relies on templates to build event entries, and offsets from Pascha.
 
+In the front end, there will be a list movable page for the current year.
+Readings for the month.
+
+A widget for the calendar
+
+A today widget.
+
+And more
+
+
 On the Admin side there will be a [[Admin menu]];
 This will point to the four [[list template page]]s, the [[list movable page]], the [[calendar page]] and the [[list events page]]. 
 
