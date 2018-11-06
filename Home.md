@@ -13,3 +13,6 @@ This is an attempt to take the concept and data from a Joomla Mod I wrote, and m
 On the Admin side there will be a [[Admin menu]];
 This will point to the four [[list template page]]s, the [[list movable page]], the [[calendar page]] and the [[list events page]]. 
 
+Also  point to the four [[edit template page]]s, the [[edit movable page]]  and the [[edit events page]]. 
+
+
